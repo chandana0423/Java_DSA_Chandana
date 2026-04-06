@@ -1,0 +1,5 @@
+package stringsexamples;
+
+public class {
+
+}
